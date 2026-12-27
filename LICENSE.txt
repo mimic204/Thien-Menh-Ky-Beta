@@ -1,0 +1,36 @@
+THIÊN MỆNH KÝ
+Bản quyền © 2026 An Hoang. Bảo lưu mọi quyền.
+
+1. Bạn được tải về, cài đặt và chơi game này miễn phí, cho mục đích cá nhân và phi thương mại.
+   Bạn được quay phim, chụp ảnh và phát trực tiếp lúc chơi.
+
+2. Nếu chưa có văn bản đồng ý của An Hoang, bạn không được:
+   - sao chép để phân phối, đăng lại, cho thuê hay bán game hoặc một phần của game;
+   - sửa đổi game, hoặc làm sản phẩm khác từ game;
+   - lấy mã nguồn, hình ảnh, âm thanh, cốt truyện hay tên gọi trong game ra để dùng vào việc khác;
+   - dịch ngược, giải mã hay phá phần bảo vệ của game, trừ khi pháp luật cho phép;
+   - gỡ bỏ hoặc sửa thông tin bản quyền.
+
+3. Đây là bản thử nghiệm, được cung cấp "nguyên trạng", không có bảo đảm nào. Trong phạm vi pháp
+   luật cho phép, An Hoang không chịu trách nhiệm về thiệt hại phát sinh từ việc dùng game, kể cả
+   việc mất dữ liệu lưu.
+
+4. Quyền chơi game chấm dứt nếu bạn vi phạm các điều trên.
+
+5. Godot Engine, Python, các thư viện và phông chữ đi kèm thuộc về tác giả của chúng và theo giấy
+   phép riêng, xem thư mục GHI-CONG. Các điều trên không áp dụng cho những phần đó.
+
+----------------------------------------------------------------------------------------------------
+
+THIEN MENH KY
+Copyright (c) 2026 An Hoang. All rights reserved.
+
+You may download, install and play this game free of charge for personal, non-commercial use, and
+record or stream your play. Without written permission from An Hoang you may not redistribute, sell,
+rent or modify the game, make other works from it, extract or reuse its code, art, sound, story or
+names, reverse engineer or decrypt it except where the law allows this, or remove this notice. The
+game is a test version provided "as is", without warranty of any kind; to the extent the law allows,
+An Hoang is not liable for any damage arising from its use, including lost saves. This permission
+ends if you break these terms. Godot Engine, Python, and the bundled libraries and fonts belong to
+their authors under their own licences (folder GHI-CONG); these terms do not apply to them.
+If the two versions differ, the Vietnamese one applies.
