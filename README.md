@@ -25,10 +25,34 @@ Muốn mở game từ màn hình chính, hãy tạo lối tắt đến tệp EXE
 | F | Tương tác |
 | X | Mở hành lý |
 
+<a id="choi-online"></a>
+
+## Chơi online với máy chủ của nhóm phát triển
+
+**[Tải may-chu.crt](https://github.com/mimic204/Thien-Menh-Ky-Beta/releases/download/v0.1.0-beta.1/may-chu.crt)** · Chứng chỉ dành riêng cho máy chủ của nhóm phát triển. Bạn cần nhận thêm địa chỉ IP hoặc tên miền từ người vận hành máy chủ khi máy chủ mở.
+
+1. Thoát game. Tải tệp ở trên rồi **chép vào thư mục có `Thien-Menh-Ky.exe`**. Không cần mở tệp hoặc cài chứng chỉ vào Windows.
+2. Ngay trong thư mục đó, tạo tệp văn bản tên `may-chu.txt`. Bật hiển thị phần mở rộng tệp để tránh đặt nhầm thành `may-chu.txt.txt`.
+3. Dán **chỉ địa chỉ máy chủ** vào dòng đầu tiên, ví dụ `192.168.1.10` nếu chơi trong cùng mạng nhà. Thay địa chỉ ví dụ bằng địa chỉ thật do chủ máy cung cấp. Bỏ tiền tố https, số cổng và dấu gạch chéo. Lưu tệp.
+4. Mở `Thien-Menh-Ky.exe`, chọn **Đăng ký tài khoản** nếu lần đầu chơi trên máy chủ này, sau đó đăng nhập. Nếu đã lưu phiên, chọn **Chơi online**.
+
+Các tệp cần nằm cùng thư mục như sau
+
+```text
+Thien-Menh-Ky.exe
+Thien-Menh-Ky.pck
+may-chu.crt
+may-chu.txt
+```
+
+**Nếu không kết nối được**, kiểm tra máy chủ có đang mở, địa chỉ có truy cập được từ mạng của bạn và chứng chỉ có đúng máy chủ không. Địa chỉ LAN chỉ dùng trong mạng tương ứng. Kết nối qua Internet chưa được xác minh.
+
+SHA-256 của tệp `may-chu.crt` là `6898fda45a727e3e69e13a80a392773aacd52b23a16cd753fa20896763a749aa`.
+
 ## Chơi thử cùng người khác
 
 - **Hai cửa sổ trên cùng máy** — chạy `Cho-2-nguoi.cmd` trong thư mục đã giải nén. Giữ cửa sổ lệnh mở khi chơi.
-- **Máy chủ riêng** — người tạo máy chủ chạy `May-chu.cmd` và làm theo hướng dẫn trong cửa sổ lệnh. Gói tải không kèm địa chỉ máy chủ công cộng. Đừng gửi khóa riêng hay thư mục dữ liệu tài khoản cho người khác.
+- **Máy chủ riêng** — người tạo máy chủ chạy `May-chu.cmd` và làm theo hướng dẫn trong cửa sổ lệnh. Nếu tự mở máy chủ, hãy gửi riêng cho người chơi tệp `may-chu.crt` do máy của bạn tạo cạnh EXE và địa chỉ hiển thị trong cửa sổ máy chủ. Chứng chỉ trên GitHub chỉ dùng cho máy chủ của nhóm phát triển. Đừng gửi khóa riêng hay thư mục dữ liệu tài khoản cho người khác.
 - Máy chủ đã được thử cục bộ. Kết nối qua Internet chưa được xác minh.
 
 ## Sao lưu và cập nhật
