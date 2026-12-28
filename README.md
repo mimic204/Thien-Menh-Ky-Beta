@@ -1,8 +1,8 @@
-# Thiên Mệnh Ký · Beta 2
+# Thiên Mệnh Ký · 0.4.0
 
 Game nhập vai tu tiên 2D pixel art cho **Windows 10/11, 64-bit**. Bản này có đủ mọi tính năng hiện có, kể cả chơi online và sạp ký gửi.
 
-**[Tải Beta 2 cho Windows · 256 MB](https://github.com/mimic204/Thien-Menh-Ky-Beta/releases/download/v0.1.0-beta.2/Thien-Menh-Ky-v0.1.0-beta.2-Windows-x64.zip)** · [Trang phát hành](https://github.com/mimic204/Thien-Menh-Ky-Beta/releases/tag/v0.1.0-beta.2) · [Báo lỗi](https://github.com/mimic204/Thien-Menh-Ky-Beta/issues)
+**[Tải bản 0.4.0 cho Windows · 429 MB](https://github.com/mimic204/Thien-Menh-Ky-Beta/releases/download/v0.4.0/Thien-Menh-Ky-v0.4.0-Windows-x64.zip)** · [Trang phát hành](https://github.com/mimic204/Thien-Menh-Ky-Beta/releases/tag/v0.4.0) · [Báo lỗi](https://github.com/mimic204/Thien-Menh-Ky-Beta/issues)
 
 ## Cài đặt
 
@@ -15,25 +15,33 @@ Game không cần cài thêm gì. Các phím điều khiển ghi trong `HUONG-DA
 
 ## Chơi cùng nhau
 
-Mở game, đăng ký hoặc đăng nhập, rồi bấm **Chơi online**. Game tự tìm máy chủ chung, tối đa 10 người cùng lúc, và mã hóa đường truyền. Mọi người cần dùng cùng một bản: Beta 1 không vào chung với Beta 2 được.
+Mở game, đăng ký hoặc đăng nhập, rồi bấm **Chơi online**. Game tự tìm máy chủ chung, tối đa 10 người cùng lúc, và mã hóa đường truyền. Nút **Máy chủ** ở màn đăng nhập cho biết máy chủ đang Online hay Offline. Mọi người nên dùng cùng một bản.
 
 Máy chủ chung chỉ có khi người vận hành đang mở máy. Nếu chưa có địa chỉ máy chủ chung, game mở một máy chủ riêng trên máy bạn và bạn chơi một mình. Bạn cũng có thể tự mở máy chủ cho nhóm bằng `May-chu.cmd`, theo `HUONG-DAN.txt`.
 
 Đừng dùng lại mật khẩu của tài khoản khác.
 
-## Từ Beta 1 lên Beta 2
+## Có gì mới trong 0.4.0
 
-- Giải nén Beta 2 vào thư mục mới. Nhân vật Beta 1 vẫn còn trên máy.
-- Nhân vật trên máy chủ chung là nhân vật mới. Muốn chơi tiếp nhân vật Beta 1, tạo file `may-chu.txt` cạnh game, bên trong ghi `127.0.0.1`. Xóa file đó để vào lại máy chủ chung.
+- Di chuyển và chém nhạy hơn: chạy, dừng tức thì, vừa chạy hoặc nhảy vừa chém.
+- Boss mới cho người mới chơi: Thạch Nhũ Vương, trong hang dưới làng. Xích Diệm Hồ có lớp giáp lửa phải phá.
+- Hai thử thách thật cho Ấn Phù Vân và Phá kiếm trận.
+- Chọn máy chủ và xem máy chủ đang Online hay Offline.
+- Ba nhân vật mẫu có hình HD khi vận chiêu và cưỡi thú; bộ chân dung mới.
+- Máy chủ đi kèm chặn người chưa đăng nhập, kể cả khi mở qua đường hầm.
+
+## Từ bản cũ lên 0.4.0
+
+- Giải nén vào thư mục mới. Nhân vật và tài khoản đã lưu trên máy vẫn còn.
 - Muốn sao lưu, thoát game rồi chép hai thư mục `%APPDATA%\VanKiem_Beta` và `%LOCALAPPDATA%\VanKiem_Beta`.
 
 ## Kiểm tra file tải về
 
 ```powershell
-Get-FileHash .\Thien-Menh-Ky-v0.1.0-beta.2-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Thien-Menh-Ky-v0.4.0-Windows-x64.zip -Algorithm SHA256
 ```
 
-SHA-256: `22b071025175a6e3449063a5608d8d334f16b36366ab6b0e3d17f7622628123b`
+SHA-256: `c7549589dd11e91de7095a8455546552aa568ac629f0619d59baaf6b34d0ee91`
 
 ## Bản quyền
 
